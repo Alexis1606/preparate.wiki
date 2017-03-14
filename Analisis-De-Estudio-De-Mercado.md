@@ -29,8 +29,8 @@ La manera de integrar un estudio de mercado puede hacerse con distintos medios d
 - La propia banca comercial publica regularmente información estadística y estudios sobre diversos sectores de la economía en donde se puede obtener las características fundamentales de las ramas de interés para el inversionista potencial.
 
 Se debe tener presente que los productos y los servicios atraviesan un ciclo ocasionado por la respuesta del consumidor(donde influye la moda). Este ciclo consta de cinco partes que son las siguientes:
--Introducción.
--Crecimiento.
--Madurez.
--Saturación.
--Abandono.
+- Introducción.
+- Crecimiento.
+- Madurez.
+- Saturación.
+- Abandono.
