@@ -12,8 +12,8 @@ Una vez que haya completado los pasos (conectarse a datos, darles forma, crear e
 
 Power BI Desktop centraliza, simplifica y agiliza lo que de otro modo podría ser un proceso de diseño y creación de repositorios e informes de inteligencia empresarial disperso, arduo y desconectado.
  
-# Base de Datos:
-Para el desarrollo de la Base de Datos se usó como proveedor de servicios AWS (https://aws.amazon.com/es/ec2/ , https://aws.amazon.com/es/rds/ ).
+# Servidor en la nube:
+Para el desarrollo de la Aplicación se usó como proveedor de servicios AWS ec2 (https://aws.amazon.com/es/ec2/).
 
 Funcionalidad de Amazon EC2
 Amazon EC2 presenta un auténtico entorno virtual de cómputo que permite utilizar interfaces de servicios web para lanzar instancias con distintos sistemas operativos, cargarlas con su entorno de aplicaciones personalizado, administrar sus permisos de acceso a la red y ejecutar su imagen utilizando los sistemas que desee.
@@ -25,6 +25,8 @@ Seleccione los tipos de instancia que desee y, a continuación, inicie, finalice
 Determine si desea una ejecución en varias localizaciones, utilizar puntos de enlace de IP estática o adjuntar almacenamiento de bloques continuo a sus instancias.
 Pague sólo por los recursos que realmente consuma, como las horas de uso de instancias o la transferencia de datos.
  
+# Servidor Base de datos:
+ara el desarrollo de la base de datos se usó como proveedor de servicios AWS RDS(https://aws.amazon.com/es/rds/)
 Características clave de Amazon RDS
 Algunas de las características que se enumeran a continuación son específicas de ciertos motores de base de datos de Amazon RDS. Consulte la página de información de cada motor para obtener los detalles específicos.
 
