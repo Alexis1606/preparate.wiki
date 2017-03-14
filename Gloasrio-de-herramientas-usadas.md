@@ -1,4 +1,5 @@
 **Power BI**
+* Herramienta para generar reportes atractivos y fáciles de usar
 
 **Amazon AWS RDS**
 * Servidor de bases de datos en SQL Server.
