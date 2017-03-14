@@ -1,4 +1,5 @@
 El concepto de mercado se refiere a dos ideas relativas a las transacciones comerciales:
+
 1.- Se trata de un lugar físico especializado en las actividades de vender y comprar productos y en algunos casos servicios. En este lugar se instalan distintos tipos de vendedores para ofrecer diversos productos o servicios, y como es aquí donde concurren los compradores con el fin de adquirir dichos bienes o servicios el mercado es un lugar físico.
 
 2.- El mercado también se refiere a las transacciones de un cierto tipo de bien o servicio, en cuanto a la relación existente entre la oferta y la demanda de dichos bienes o servicios. Es la evolución de un conjunto de movimientos a la alza y a la baja que se dan en torno a los intercambios de mercancías específicas o servicios y además en función del tiempo o lugar. Aparece así la delimitación de un mercado de productos, un mercado regional, o un mercado sectorial. Esta referencia es analizable, se puede cuantificar, delimitar e inclusive influir en ella.
