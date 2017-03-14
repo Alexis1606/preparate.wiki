@@ -4,4 +4,17 @@
 * Servidor de bases de datos en SQL Server
 
 **Amazon AWS EC2**
-*Má
+*Máquina virtual de Ubuntu en la nube
+
+**DBSchema**
+
+**Putty**
+
+**InVision**
+
+**La que te dijo Manuel que usó**
+
+**Github**
+
+
+
