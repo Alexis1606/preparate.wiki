@@ -4,7 +4,7 @@
 * Servidor de bases de datos en SQL Server
 
 **Amazon AWS EC2**
-*Máquina virtual de Ubuntu en la nube
+* Máquina virtual de Ubuntu en la nube
 
 **DBSchema**
 
